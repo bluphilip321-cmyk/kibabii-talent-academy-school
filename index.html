@@ -1,0 +1,653 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="google-site-verification" content="Wd5LhOvQeavbaEfSY_XfysO87TWBp1lkXWqUaJ1N-sI" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Kibabii Talent Academy | Bungoma</title>
+
+<meta name="description" content="Kibabii Talent Academy in Bungoma, Kenya. Quality CBC education, talent development, daycare, pre-primary and primary education.">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #263238;
+    line-height: 1.7;
+    background: #f8faf9;
+}
+
+:root {
+    --green: #075333;
+    --dark: #063b27;
+    --gold: #f5c542;
+    --light: #eaf4ed;
+}
+
+header {
+    background: var(--dark);
+    color: white;
+    padding: 17px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-size: 21px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: var(--gold);
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: var(--gold);
+}
+
+.hero {
+    min-height: 570px;
+    background:
+    linear-gradient(rgba(0,35,20,.72),rgba(0,35,20,.72)),
+    url("https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=1600")
+    center/cover;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 40px 20px;
+}
+
+.hero-content {
+    max-width: 850px;
+}
+
+.hero h1 {
+    font-size: clamp(34px, 6vw, 55px);
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 19px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 13px 24px;
+    margin: 6px;
+    background: var(--gold);
+    color: var(--dark);
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: .3s;
+}
+
+.btn:hover {
+    background: white;
+    transform: translateY(-2px);
+}
+
+section {
+    padding: 70px 8%;
+}
+
+.section-title {
+    text-align: center;
+    color: var(--green);
+    font-size: 32px;
+    margin-bottom: 35px;
+}
+
+.intro {
+    max-width: 900px;
+    text-align: center;
+    margin: auto;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+    gap: 24px;
+    margin-top: 35px;
+}
+
+.card {
+    background: white;
+    padding: 28px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0,0,0,.06);
+}
+
+.card h3 {
+    color: var(--green);
+    margin-bottom: 12px;
+}
+
+.icon {
+    font-size: 38px;
+    margin-bottom: 12px;
+}
+
+.mission {
+    background: var(--light);
+}
+
+.classes {
+    background: white;
+}
+
+.class-card {
+    border-top: 4px solid var(--gold);
+}
+
+.admissions {
+    background: var(--green);
+    color: white;
+    text-align: center;
+}
+
+.admissions .section-title {
+    color: white;
+}
+
+.fees {
+    background: #f8faf9;
+}
+
+.table-wrap {
+    overflow-x: auto;
+    max-width: 850px;
+    margin: auto;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+    background: white;
+    text-align: center;
+}
+
+th, td {
+    padding: 15px;
+    border: 1px solid #ddd;
+    white-space: nowrap;
+}
+
+th {
+    background: var(--dark);
+    color: white;
+}
+
+tr:nth-child(even) {
+    background: #edf5ef;
+}
+
+.note {
+    text-align: center;
+    margin-top: 18px;
+    color: #555;
+}
+
+.gallery {
+    background: var(--light);
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+    gap: 18px;
+}
+
+.gallery-grid img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 9px;
+    transition: .3s;
+}
+
+.gallery-grid img:hover {
+    transform: scale(1.025);
+}
+
+.contact {
+    background: white;
+    text-align: center;
+}
+
+.contact-details {
+    max-width: 650px;
+    margin: auto;
+}
+
+.contact-details p {
+    margin: 13px;
+}
+
+.contact a {
+    color: var(--green);
+}
+
+footer {
+    background: var(--dark);
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+footer span {
+    color: var(--gold);
+}
+
+.whatsapp {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    background: #128c48;
+    color: white;
+    padding: 13px 18px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    box-shadow: 0 3px 12px #999;
+    z-index: 10;
+}
+
+@media(max-width: 700px) {
+    header {
+        justify-content: center;
+        text-align: center;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .hero {
+        min-height: 470px;
+    }
+
+    section {
+        padding: 50px 6%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+    <div class="logo">
+        KIBABII <span>TALENT ACADEMY</span>
+    </div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#academics">Academics</a>
+        <a href="#admissions">Admissions</a>
+        <a href="#fees">Fees</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- HERO -->
+
+<div class="hero" id="home">
+    <div class="hero-content">
+
+        <h1>Welcome to Kibabii Talent Academy</h1>
+
+        <p>
+            Identifying Talent. Nurturing Potential.
+            Building a Brighter Future.
+        </p>
+
+        <a href="#about" class="btn">Discover Our School</a>
+
+        <a href="#admissions" class="btn">Admissions</a>
+
+    </div>
+</div>
+
+<!-- ABOUT -->
+
+<section id="about">
+
+    <h2 class="section-title">About Our School</h2>
+
+    <div class="intro">
+
+        <p>
+            Kibabii Talent Academy is an educational institution
+            located in Bungoma, Kenya.
+
+            We are committed to identifying, nurturing and
+            developing pupils' talents and abilities while
+            promoting quality education through the
+            Competency Based Curriculum (CBC).
+
+            We aim to provide a safe, clean and supportive
+            learning environment where every learner has
+            an opportunity to grow and succeed.
+        </p>
+
+    </div>
+
+    <div class="cards">
+
+        <div class="card">
+            <div class="icon">🎯</div>
+            <h3>Our Mission</h3>
+
+            <p>
+                To identify, nurture and develop pupils'
+                talents and abilities for individual development.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="icon">🌍</div>
+            <h3>Our Vision</h3>
+
+            <p>
+                To be a centre of excellence in provision
+                of quality CBC education in Kenya and abroad.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="icon">⭐</div>
+            <h3>Our Commitment</h3>
+
+            <p>
+                Promoting learning, talent development,
+                discipline and individual growth.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ACADEMICS -->
+
+<section class="classes" id="academics">
+
+    <h2 class="section-title">Our Academic Programmes</h2>
+
+    <div class="cards">
+
+        <div class="card class-card">
+            <div class="icon">🧸</div>
+            <h3>Daycare</h3>
+            <p>A welcoming environment for early childhood care.</p>
+        </div>
+
+        <div class="card class-card">
+            <div class="icon">🎨</div>
+            <h3>PP1</h3>
+            <p>Building early learning foundations through discovery.</p>
+        </div>
+
+        <div class="card class-card">
+            <div class="icon">📚</div>
+            <h3>PP2</h3>
+            <p>Preparing young learners for primary education.</p>
+        </div>
+
+        <div class="card class-card">
+            <div class="icon">✏️</div>
+            <h3>Grade 1–3</h3>
+            <p>Developing essential foundational learning skills.</p>
+        </div>
+
+        <div class="card class-card">
+            <div class="icon">🎓</div>
+            <h3>Grade 4–6</h3>
+            <p>Supporting learners as they develop their abilities.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ADMISSIONS -->
+
+<section class="admissions" id="admissions">
+
+    <h2 class="section-title">Admissions Are Welcome</h2>
+
+    <p>
+        Give your child an opportunity to discover their
+        potential at Kibabii Talent Academy.
+    </p>
+
+    <p style="margin:20px 0">
+        We welcome enquiries for Daycare, PP1, PP2
+        and Grade 1 to Grade 6.
+    </p>
+
+    <a class="btn"
+       href="https://wa.me/254712197701?text=Hello%20Kibabii%20Talent%20Academy.%20I%20would%20like%20to%20enquire%20about%20admission.">
+       Enquire About Admission
+    </a>
+
+</section>
+
+<!-- SCHOOL FEES -->
+
+<section class="fees" id="fees">
+
+    <h2 class="section-title">Our School Fees Structure</h2>
+
+    <p style="text-align:center;margin-bottom:25px">
+        School fees per term (Kenya Shillings).
+    </p>
+
+    <div class="table-wrap">
+
+        <table>
+
+            <thead>
+                <tr>
+                    <th>Class</th>
+                    <th>Term 1</th>
+                    <th>Term 2</th>
+                    <th>Term 3</th>
+                </tr>
+            </thead>
+
+            <tbody>
+
+                <tr>
+                    <td>Daycare</td>
+                    <td>4,500</td>
+                    <td>4,000</td>
+                    <td>3,800</td>
+                </tr>
+
+                <tr>
+                    <td>PP1</td>
+                    <td>5,000</td>
+                    <td>4,500</td>
+                    <td>4,300</td>
+                </tr>
+
+                <tr>
+                    <td>PP2</td>
+                    <td>5,500</td>
+                    <td>5,000</td>
+                    <td>4,800</td>
+                </tr>
+
+                <tr>
+                    <td>Grade 1–3</td>
+                    <td>7,000</td>
+                    <td>6,500</td>
+                    <td>6,000</td>
+                </tr>
+
+                <tr>
+                    <td>Grade 4–6</td>
+                    <td>8,000</td>
+                    <td>7,500</td>
+                    <td>7,000</td>
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+    <p class="note">
+        For further clarification on school fees and other
+        charges, please contact the school administration.
+    </p>
+
+</section>
+
+<!-- GALLERY -->
+
+<section class="gallery" id="gallery">
+
+    <h2 class="section-title">Our School Gallery</h2>
+
+    <p style="text-align:center;margin-bottom:30px">
+        A glimpse of learning and educational experiences.
+    </p>
+
+    <div class="gallery-grid">
+
+        <img
+        src="https://images.unsplash.com/photo-1509062522246-3755977927d7?w=700"
+        alt="Classroom learning">
+
+        <img
+        src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?w=700"
+        alt="Children learning">
+
+        <img
+        src="https://images.unsplash.com/photo-1580582932707-520aed937b7b?w=700"
+        alt="School environment">
+
+        <img
+        src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=700"
+        alt="Education and learning">
+
+    </div>
+
+    <p class="note">
+        School-specific photographs can be added to this gallery.
+    </p>
+
+</section>
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+
+    <h2 class="section-title">Get In Touch</h2>
+
+    <div class="contact-details">
+
+        <p><strong>School:</strong> Kibabii Talent Academy</p>
+
+        <p><strong>Location:</strong> JG7Q+72C, Bungoma, Kenya</p>
+
+        <p>
+            <strong>Phone:</strong>
+            <a href="tel:+254712197701">+254 712 197 701</a>
+        </p>
+
+        <p>
+            <strong>Email:</strong>
+            <a href="mailto:kibabiitalentacademy@gmail.com">
+                kibabiitalentacademy@gmail.com
+            </a>
+        </p>
+
+        <a class="btn"
+           href="https://wa.me/254712197701"
+           target="_blank">
+           WhatsApp Us
+        </a>
+
+        <a class="btn"
+           href="https://www.google.com/maps/search/?api=1&query=JG7Q%2B72C+Bungoma+Kenya"
+           target="_blank">
+           Find Our Location
+        </a>
+
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+    <h3>KIBABII <span>TALENT ACADEMY</span></h3>
+
+    <p>Identifying Talent. Nurturing Potential.</p>
+
+    <p>
+        Quality CBC Education | Bungoma, Kenya
+    </p>
+
+    <p style="margin-top:15px">
+        © <span id="year"></span>
+        Kibabii Talent Academy. All Rights Reserved.
+    </p>
+
+</footer>
+
+<!-- WHATSAPP FLOATING BUTTON -->
+
+<a class="whatsapp"
+   href="https://wa.me/254712197701"
+   target="_blank">
+   WhatsApp
+</a>
+
+<script>
+document.getElementById("year").textContent =
+    new Date().getFullYear();
+</script>
+
+</body>
+</html>
